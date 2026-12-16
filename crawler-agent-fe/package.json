@@ -82,6 +82,7 @@
     "postcss": "^8.5.26",
     "sharp": "^0.35.5",
     "glob": "14.0.6",
+    "**/flat-cache/rimraf": "6.1.4",
     "**/test-exclude/minimatch": "11.0.13"
   }
 }
