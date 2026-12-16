@@ -29,13 +29,9 @@
     "concurrently": "10.0.6",
     "rimraf": "6.1.4",
     "ts-node": "10.9.2",
-    "ts-node-dev": "2.0.0",
     "typescript": "5.5.3"
   },
   "resolutions": {
-    "**/@crawlee/core/minimatch": "11.0.10",
-    "css-what": "8.1.0",
-    "**/ts-node-dev/rimraf": "4.4.1",
-    "glob": "14.0.7"
+    "**/@crawlee/core/minimatch": "11.0.10"
   }
 }
